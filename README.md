@@ -23,6 +23,7 @@ More projects and store links: **[iamjenjohns.com](https://iamjenjohns.com)**
 - **[flutter-ci-cd-template](https://github.com/JenjohnsJohn/flutter-ci-cd-template)** – reusable GitHub Actions checks for Flutter with a tested coverage gate.
 - **[receipt_builder](https://github.com/JenjohnsJohn/receipt_builder)** – Dart package: fixed-width receipt layout with plain-text and ESC/POS output for thermal printers.
 - **[dynamic_localization](https://github.com/JenjohnsJohn/dynamic_localization)** – Dart package: translations that can be updated at runtime, with ICU-style plurals, locale fallback and checked updates.
+- **[open-pricing-engine](https://github.com/JenjohnsJohn/open-pricing-engine)** – TypeScript engine: prices a cart from declarative rules (discounts, tiers, cart offers, tax) in whole cents, with a reason for every amount.
 
 ## Stack
 
